@@ -59,6 +59,13 @@ Publication dates and version numbers below follow the linked Zenodo records. Th
 * **Current version:** 1.0
 * **PDF:** [Open PDF on GitHub](papers/05-variant-11-minimal-nontrivial-instance/Variant_11_as_a_Minimal_Nontrivial_Instance_of_the_Common_Support_Interval.pdf) · [Zenodo record](https://zenodo.org/records/23485163)
 
+### 6. The Disclosure Module in Finite Boolean Functions
+* **DOI:** [10.5281/zenodo.25025313](https://doi.org/10.5281/zenodo.25025313)
+* **Summary:** This paper introduces the disclosure module in finite Boolean functions, distinguishing structural separation, syntactic exposure, and disclosure. It establishes the distinction between determinational completeness and reconstructive completeness and develops an explanatory architecture in which a fixed typed object, an adopted presentation, and a guiding question jointly specify the explanatory path.
+* **Published:** 9 December 2026
+* **Current version:** 1.0
+* **PDF:** [Open PDF on GitHub](papers/06-disclosure-module/The_Disclosure_Module_in_Finite_Boolean_Functions.pdf) · [Zenodo record](https://zenodo.org/records/25025313)
+
 ## Citation (BibTeX)
 Complete BibTeX entries for the five publications listed above are provided in [`metadata/publications.bib`](metadata/publications.bib). The entries identify each publication separately and include its DOI.
 
